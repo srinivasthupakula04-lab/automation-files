@@ -1,0 +1,26 @@
+name: Hello World Demo
+
+on: 
+ push: 
+  branches:
+  - main
+
+jobs:
+  say-hello:
+  runs-on: windows-latest
+      steps:
+  - name: checkout code
+    uses: actions/checkout@v3
+
+    - name: print hello
+      run: echo "hello world"
+  
+  
+  
+  
+   
+  
+
+
+
+
